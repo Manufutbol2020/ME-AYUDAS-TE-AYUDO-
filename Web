@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Me ayudas, Te ayudo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+header {
+  background: linear-gradient(90deg, #1e90ff, #0077cc);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  display: inline-block;
+  width: 260px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btn {
+  background: #ff6600;
+  color: white;
+  padding: 12px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Me ayudas, Te ayudo</h1>
+  <p>Es un placer ayudarte a contar con los demás</p>
+</header>
+
+<div class="section">
+  <h2>Personas disponibles</h2>
+
+  <!-- PERFIL 1 -->
+  <div class="card">
+    <h3>Juan Pérez</h3>
+    <p>Limpieza • Disponible hoy</p>
+    <a href="TU_LINK_STRIPE_JUAN">
+      <button class="btn">Desbloquear contacto ($20)</button>
+    </a>
+  </div>
+
+  <!-- PERFIL 2 -->
+  <div class="card">
+    <h3>Ana López</h3>
+    <p>Cuidado de niños • Experiencia 3 años</p>
+    <a href="TU_LINK_STRIPE_ANA">
+      <button class="btn">Desbloquear contacto ($20)</button>
+    </a>
+  </div>
+
+  <!-- PERFIL 3 -->
+  <div class="card">
+    <h3>Carlos Ramírez</h3>
+    <p>Mudanzas • Camioneta propia</p>
+    <a href="TU_LINK_STRIPE_CARLOS">
+      <button class="btn">Desbloquear contacto ($20)</button>
+    </a>
+  </div>
+
+  <!-- PERFIL 4 -->
+  <div class="card">
+    <h3>Sofía Torres</h3>
+    <p>Enfermería • Turnos nocturnos</p>
+    <a href="TU_LINK_STRIPE_SOFIA">
+      <button class="btn">Desbloquear contacto ($20)</button>
+    </a>
+  </div>
+
+  <!-- PERFIL 5 -->
+  <div class="card">
+    <h3>Diego Martínez</h3>
+    <p>Tecnología • Soporte técnico</p>
+    <a href="TU_LINK_STRIPE_DIEGO">
+      <button class="btn">Desbloquear contacto ($20)</button>
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
